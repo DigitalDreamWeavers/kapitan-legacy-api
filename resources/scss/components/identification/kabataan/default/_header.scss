@@ -1,0 +1,75 @@
+.ap-identification {
+    .ap-header {
+        margin-top: 5px;
+        margin-bottom: 0;
+    
+        .ap-header-table {
+            width: 100%;
+            margin: 0 auto;
+    
+            .ap-header-table td{
+                vertical-align: top;
+            }
+            
+            .ap-header-logo {
+                display: inline-block;
+                vertical-align: middle;
+                padding-right: 10px;
+                // text-align: center;
+                // border: 1px solid black;
+            }
+            
+            .ap-header-republic{
+                font-family: 'BulldogBold';
+                font-size: 24px;
+                font-weight: bold;
+                line-height: 4px;
+                // letter-spacing: 2px;
+                color: white;
+                text-align: right;
+                margin-top: 10px;
+            }
+
+            .ap-header-barangay {
+                font-family: 'BulldogBold';
+                font-size: 16px;
+                font-weight: bold;
+                line-height: 4px;
+                // letter-spacing: 2px;
+                color: white;
+                text-align: right;
+                margin-top: -10px;
+            }
+            
+            .ap-header-city{
+                font-family: 'BulldogBold';
+                font-size: 12px;
+                font-weight: bold;
+                line-height: 4px;
+                // letter-spacing: 2px;
+                color: white;
+                text-align: right;
+                margin-top: -5px;
+            }
+            
+            
+        }
+    
+        .ap-header-title {
+            width: 100%;
+            height: 20px;
+            // background: #228CDB;
+            padding-top: 5px;
+    
+            p {
+                font-family: 'ArialBold';
+                margin: 0;
+                text-align: center;
+                font-size: 14px;
+                // color: white;
+                font-weight: bold;
+                letter-spacing: 2px;
+            }
+        }
+    }
+}

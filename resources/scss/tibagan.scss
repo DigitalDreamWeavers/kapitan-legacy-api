@@ -1,0 +1,29 @@
+@font-face {
+    font-family: 'ArialRegular';
+    src: url('../fonts/Arial/Arial-Regular.ttf')
+}
+
+@font-face {
+    font-family: 'ArialBold';
+    src: url('../fonts/Arial/Arial-Bold.ttf')
+}
+
+
+@font-face {
+    font-family: 'VerdanaBold';
+    src: url('../fonts/Verdana/Verdana-Bold.ttf')
+}
+
+@font-face {
+    font-family: 'BodoniMTBlack';
+    src: url('../fonts/BodoniMT/BodoniMT-Black.ttf')
+}
+
+// Components - Advanced multi-part components with lots of possiblities
+@import './components/tibagan/paper';
+@import './components/tibagan/header';
+@import './components/tibagan/sidebar';
+@import './components/tibagan/content';
+@import './components/tibagan/footer';
+
+@import './elements/quill';

@@ -1,0 +1,302 @@
+.ap-identification-front {
+
+    .ap-content {
+        margin-top: 5px;
+
+        .ap-watermark {
+            position: relative;
+            width: 100%;
+    
+            img {
+                position: absolute;
+                opacity: 0.15; /* Firefox, Chrome, Safari, Opera, IE >= 9 (preview) */
+                filter:alpha(opacity=15); /* for <= IE 8 */
+                width: 200px;
+                height: 200px;
+                top: 30px;
+                left: 20px;
+                right: 0;
+                z-index: 9999;
+            }
+        }
+
+        .ap-photo {
+            margin-top: 20px;
+            text-align: center;
+            
+            img {
+                width: 100px;
+                height: 100px;
+                border: .50px solid #999999;
+                border-radius: 5px;
+                box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+                z-index: 9999;
+            }
+        }
+
+        .ap-details 
+        {
+            padding-left: 5px;
+            padding-right: 5px;
+
+            text-align: center;
+
+            margin-top: 10px;
+
+            .ap-name {
+                // small {
+                //     font-family: 'ArialItalic';
+                //     font-size: 8px;
+                //     font-style: italic;
+                // }
+    
+                p {
+                    font-family: 'ArialBold';
+                    margin-top: 0px;
+                    margin-bottom: -5px;
+                    font-size: 18px;
+                    font-weight: bold;
+                    // letter-spacing: -1px;
+                }
+            }
+
+            .ap-other {
+                margin-top: 5px;
+                
+                small {
+                    font-family: 'ArialItalic';
+                    font-size: 8px;
+                    font-style: italic;
+                }
+    
+                p {
+                    font-family: 'ArialBold';
+                    margin-top: 0px;
+                    margin-bottom: -5px;
+                    font-size: 12px;
+                    font-weight: bold;
+                    letter-spacing: -1px;
+                }
+            }
+
+            .ap-signature {
+
+                text-align: center;
+    
+                .ap-line {
+                    margin-top: 15px;
+                    width: 100%;
+                    border-top: 1px solid #999999;
+                }
+    
+                small {
+                    font-family: 'ArialItalic';
+                    font-size: 8px;
+                    font-style: italic;
+                }
+            }
+
+        }
+    }
+
+}
+
+.ap-identification-back {
+
+    .ap-content {
+        margin-top: 5px;
+
+        h3 {
+            font-family: 'ArialBold';
+            text-align: center;
+            font-size: 12px;
+            text-decoration: underline;
+            font-weight: bold;
+        }
+
+        .ap-watermark {
+            position: relative;
+            width: 100%;
+    
+            img {
+                position: absolute;
+                opacity: 0.15; /* Firefox, Chrome, Safari, Opera, IE >= 9 (preview) */
+                filter:alpha(opacity=15); /* for <= IE 8 */
+                width: 185px;
+                height: 185px;
+                top: 60px;
+                left: 50px;
+                right: 0;
+                z-index: 9999;
+            }
+        }
+
+        .ap-ids 
+        {
+            padding-left: 3px;
+            padding-right: 3px;
+            padding-top: 3px;
+            padding-bottom: 5px;
+
+            margin: 6px 6px;
+            border-radius: 5px;
+            background-color: rgba(255, 255, 255, 1);
+
+            min-height: 180px;
+
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+
+            -webkit-display: -webkit-flex; /* wkhtmltopdf uses this one */
+            -webkit-flex-direction: column; /* wkhtmltopdf uses this one */
+            -webkit-justify-content: space-between;
+    
+            .ap-other {
+                margin-top: 1px;
+    
+                table {
+                    width: 100%;
+                    border-spacing: 0px;
+            
+                    td {
+                        vertical-align: top;
+                        padding: 0;
+                    }
+                }
+    
+                .ap-details {
+                    text-align: center;
+
+                    small {
+                        font-family: 'ArialRegular';
+                        font-size: 8px;
+                    }
+    
+                    p {
+                        font-family: 'ArialBold';
+                        margin: 0px;
+                        font-size: 13px;
+                        font-weight: bold;
+                        // letter-spacing: -1px;
+                    }
+                }
+            }
+        }
+
+
+        .ap-content-table {
+            width: 100%;
+            border-spacing: 0px;
+    
+            td {
+                vertical-align: top;
+                padding: 5px 5px;
+            }
+        }
+
+        .ap-approvals {
+            margin-top: 15px;
+
+            .ap-emergency-details {
+                text-align: center;
+
+                .ap-label {
+                    font-family: 'ArialRegular';
+                    font-size: 8px;
+                }
+
+                .ap-name {
+                    font-family: 'ArialBold';
+                    margin-top: 0px;
+                    margin-bottom: 0px;
+                    font-size: 13px;
+                    font-weight: bold;
+                    // letter-spacing: -1px;
+                }
+            }
+
+            .ap-approval-with-signature {
+                margin-top: 5px;
+                text-align: center;
+
+                img {
+                    width: 90px;
+                    height: 30px;
+                    // margin-top: -10px;
+                }
+
+                p {
+                    font-family: 'ArialBold';
+                    margin-bottom: 0%;
+                    margin-top: -5px;
+                    font-size: 13px;
+                    font-weight: bold;
+                    line-height: 0;
+                    // letter-spacing: -1px;
+                }
+
+                small {
+                    font-family: 'ArialRegular';
+                    font-size: 8px;
+                    font-weight: bold
+                }
+            }
+
+            .ap-approval-without-signature {
+                margin-top: 40px;
+                text-align: center;
+
+                p {
+                    font-family: 'ArialBold';
+                    margin-bottom: 0%;
+                    font-size: 13px;
+                    font-weight: bold;
+                    line-height: 0;
+                    margin-top: 5px;
+                    // letter-spacing: -1px;
+                }
+
+                small {
+                    font-family: 'ArialRegular';
+                    font-size: 8px;
+                    font-weight: bold
+                }
+            }
+        }
+
+        .ap-content-footer {
+            margin-top: 10px;
+            text-align: center;
+
+            small {
+                font-family: 'ArialBold';
+                font-weight: bold;
+                font-size: 8px;
+            }
+
+            .ap-details {
+                margin-top: -8px;
+
+                small {
+                    font-size: 8px;
+                }
+
+            }
+
+            .ap-details-first {
+                margin-top: -4px;
+            }
+
+            .ap-details-last {
+                font-family: 'ArialItalic';
+                margin-top: -4px;
+                font-style: italic;
+            }
+        }
+
+
+
+    }
+
+}

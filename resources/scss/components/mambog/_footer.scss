@@ -1,0 +1,23 @@
+.ap-footer {
+    position: absolute;
+    top: 1160px;
+    padding-right: 25px;
+    
+    .ap-mission {
+        // padding: 5px;
+
+        .ap-label {
+            font-size: 10px;
+            font-style: italic;
+        }
+
+        .ap-statement {
+            font-size: 11px;
+            text-align: justify;
+        }
+    }
+    
+    .ap-copyright {
+        text-align: center;
+    }
+}

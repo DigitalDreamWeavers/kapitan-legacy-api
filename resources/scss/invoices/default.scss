@@ -1,0 +1,11 @@
+@font-face {
+    font-family: 'ArialRegular';
+    src: url('../../fonts/Arial/Arial-Regular.ttf')
+}
+@font-face {
+    font-family: 'ArialBold';
+    src: url('../../fonts/Arial/Arial-Bold.ttf')
+}
+
+@import './default/paper';
+@import './default/content';

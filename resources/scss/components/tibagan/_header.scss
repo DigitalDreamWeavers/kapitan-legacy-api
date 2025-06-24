@@ -1,0 +1,69 @@
+.ap-header {
+
+    .ap-header-table {
+        width: 100%;
+        margin: 0 auto;
+
+        .ap-header-table td{
+            vertical-align: middle;
+        }
+        
+        .ap-header-table-text{
+            text-align: center;
+            padding: 0px !important;
+        }
+        
+        .ap-header-logo {
+            text-align: center;
+            // border: 1px solid black;
+        }
+        
+        .ap-header-republic{
+            font-size: 14px;
+            line-height: 6px;
+            letter-spacing: 2px;
+            font-weight: bold;
+            margin-top: 30px;
+        }
+        
+        .ap-header-city{
+            font-size: 14px;
+            line-height: 4px;
+            letter-spacing: 2px;
+            font-weight: bold;
+        }
+        
+        .ap-header-barangay {
+            font-family: 'VerdanaBold';
+            font-size: 34px;
+            font-weight: bold;
+            line-height: 4px;
+            text-shadow: 3px 3px 2px rgba(81, 145, 255, 1);
+            // letter-spacing: 2px;
+        }
+
+        .ap-header-office{
+            font-family: 'BodoniMTBlack';
+            font-weight: bold;
+            font-size: 18px;
+            line-height: 4px;
+            // letter-spacing: 2px;
+        }
+
+        .ap-header-label {
+            font-size: 11px;
+            font-style: italic;
+            margin: 0px;
+        }
+    }
+
+    .ap-header-border {
+        text-align: center;
+
+        img {
+            width: 1200px;
+            height: 40px;
+        }
+    }
+}
+

@@ -1,0 +1,370 @@
+@font-face {
+  font-family: "ArialRegular";
+  src: url(/fonts/Arial-Regular.ttf?361060c71940cc7b86461fcdc511f9ad);
+}
+
+@font-face {
+  font-family: "ArialItalic";
+  src: url(/fonts/Arial-Italic.ttf?02bce9f1940e7fe092818f37d244279f);
+}
+
+@font-face {
+  font-family: "ArialBold";
+  src: url(/fonts/Arial-Bold.ttf?cace6dc6ba96612734e1d1f03da1de0a);
+}
+
+@font-face {
+  font-family: "BulldogBold";
+  src: url(/fonts/Bulldog-Bold.ttf?c7e6eb58de5146aa3a83585a43a1fb58);
+}
+
+/* ==================================================
+    Component: Paper
+   ================================================== */
+
+.ap-paper {
+  font-family: serif;
+  position: relative;
+  box-sizing: border-box;
+  padding: 40px 40px;
+}
+
+.ap-paper-preview {
+  width: 8.5in;
+  margin: 10px auto;
+  border: 1px solid #E5E5E5;
+}
+
+.ap-paper-footer {
+  margin-top: 40px;
+  text-align: center;
+}
+
+.ap-new-paper {
+  page-break-before: always;
+}
+
+.ap-identification {
+  width: 400px;
+  height: 250px;
+  padding-top: 2px;
+  padding-bottom: 2px;
+  padding-left: 10px;
+  padding-right: 10px;
+  border: 1px solid black;
+  border-radius: 10px;
+}
+
+.ap-identification .ap-header {
+  margin-top: 5px;
+  margin-bottom: 0;
+}
+
+.ap-identification .ap-header .ap-header-table {
+  width: 100%;
+  margin: 0 auto;
+}
+
+.ap-identification .ap-header .ap-header-table .ap-header-table td {
+  vertical-align: top;
+}
+
+.ap-identification .ap-header .ap-header-table .ap-header-logo {
+  display: inline-block;
+  vertical-align: middle;
+  padding-right: 10px;
+}
+
+.ap-identification .ap-header .ap-header-table .ap-header-republic {
+  font-family: "BulldogBold";
+  font-size: 24px;
+  font-weight: bold;
+  line-height: 4px;
+  color: white;
+  text-align: right;
+  margin-top: 10px;
+}
+
+.ap-identification .ap-header .ap-header-table .ap-header-barangay {
+  font-family: "BulldogBold";
+  font-size: 16px;
+  font-weight: bold;
+  line-height: 4px;
+  color: white;
+  text-align: right;
+  margin-top: -10px;
+}
+
+.ap-identification .ap-header .ap-header-table .ap-header-city {
+  font-family: "BulldogBold";
+  font-size: 12px;
+  font-weight: bold;
+  line-height: 4px;
+  color: white;
+  text-align: right;
+  margin-top: -5px;
+}
+
+.ap-identification .ap-header .ap-header-title {
+  width: 100%;
+  height: 20px;
+  padding-top: 5px;
+}
+
+.ap-identification .ap-header .ap-header-title p {
+  font-family: "ArialBold";
+  margin: 0;
+  text-align: center;
+  font-size: 14px;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+.ap-identification-front .ap-content {
+  margin-top: 10px;
+}
+
+.ap-identification-front .ap-content .ap-content-table {
+  width: 100%;
+  border-spacing: 0px;
+}
+
+.ap-identification-front .ap-content .ap-content-table td {
+  vertical-align: top;
+  padding: 5px 5px;
+}
+
+.ap-identification-front .ap-content .ap-content-photo {
+  margin-top: 5px;
+  text-align: center;
+}
+
+.ap-identification-front .ap-content .ap-content-photo img {
+  width: 90px;
+  height: 90px;
+  border: 0.5px solid #999999;
+  border-radius: 5px;
+  box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+}
+
+.ap-identification-front .ap-content .ap-content-signature {
+  text-align: center;
+}
+
+.ap-identification-front .ap-content .ap-content-signature .ap-line {
+  margin-top: 30px;
+  width: 100%;
+  border-top: 1px solid black;
+}
+
+.ap-identification-front .ap-content .ap-content-signature small {
+  font-family: "BulldogBold";
+  font-size: 10px;
+}
+
+.ap-identification-front .ap-content .ap-content-details {
+  padding-left: 5px;
+  padding-right: 5px;
+  margin-top: 5px;
+}
+
+.ap-identification-front .ap-content .ap-content-details .ap-watermark {
+  position: relative;
+  width: 100%;
+}
+
+.ap-identification-front .ap-content .ap-content-details .ap-watermark img {
+  position: absolute;
+  opacity: 0.25;
+  /* Firefox, Chrome, Safari, Opera, IE >= 9 (preview) */
+  filter: alpha(opacity=25);
+  /* for <= IE 8 */
+  width: 175px;
+  height: 175px;
+  top: -15px;
+  left: 40px;
+  right: 0;
+  z-index: 1;
+}
+
+.ap-identification-front .ap-content .ap-content-details .ap-name {
+  text-align: center;
+}
+
+.ap-identification-front .ap-content .ap-content-details .ap-name small {
+  font-family: "ArialItalic";
+  font-size: 8px;
+  font-style: italic;
+}
+
+.ap-identification-front .ap-content .ap-content-details .ap-name p {
+  font-family: "BulldogBold";
+  margin: 0;
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.ap-identification-front .ap-content .ap-content-details .ap-other {
+  margin-top: 5px;
+}
+
+.ap-identification-front .ap-content .ap-content-details .ap-other table {
+  width: 100%;
+  border-spacing: 0px;
+}
+
+.ap-identification-front .ap-content .ap-content-details .ap-other table td {
+  vertical-align: top;
+  padding: 0;
+}
+
+.ap-identification-front .ap-content .ap-content-details .ap-other .ap-details {
+  margin-top: 10px;
+  text-align: center;
+}
+
+.ap-identification-front .ap-content .ap-content-details .ap-other .ap-details small {
+  font-family: "ArialItalic";
+  font-size: 8px;
+  font-style: italic;
+}
+
+.ap-identification-front .ap-content .ap-content-details .ap-other .ap-details p {
+  font-family: "BulldogBold";
+  margin: 0;
+  font-size: 14px;
+  font-weight: bold;
+  margin-bottom: -5px;
+}
+
+.ap-identification-back .ap-content {
+  margin-top: 5px;
+}
+
+.ap-identification-back .ap-content h3 {
+  font-family: "ArialBold";
+  text-align: center;
+  font-size: 12px;
+  text-decoration: underline;
+  font-weight: bold;
+}
+
+.ap-identification-back .ap-content .ap-content-table {
+  width: 100%;
+  border-spacing: 0px;
+}
+
+.ap-identification-back .ap-content .ap-content-table td {
+  vertical-align: top;
+  padding: 5px 5px;
+}
+
+.ap-identification-back .ap-content .ap-content-details {
+  padding-left: 10px;
+}
+
+.ap-identification-back .ap-content .ap-content-details .ap-watermark {
+  position: relative;
+  width: 100%;
+}
+
+.ap-identification-back .ap-content .ap-content-details .ap-watermark img {
+  position: absolute;
+  opacity: 0.25;
+  /* Firefox, Chrome, Safari, Opera, IE >= 9 (preview) */
+  filter: alpha(opacity=25);
+  /* for <= IE 8 */
+  width: 200px;
+  height: 200px;
+  top: 20px;
+  left: 40px;
+  right: 0;
+  z-index: 1;
+}
+
+.ap-identification-back .ap-content .ap-content-details .ap-title {
+  font-family: "BulldogBold";
+  font-size: 14px;
+  margin: 0px;
+}
+
+.ap-identification-back .ap-content .ap-content-details .ap-text {
+  font-family: "BulldogBold";
+  font-size: 8px;
+  text-align: justify;
+}
+
+.ap-identification-back .ap-content .ap-content-approvals {
+  margin-top: 30px;
+}
+
+.ap-identification-back .ap-content .ap-content-approvals .ap-approval-with-signature {
+  text-align: center;
+}
+
+.ap-identification-back .ap-content .ap-content-approvals .ap-approval-with-signature img {
+  width: 60px;
+  height: 30px;
+}
+
+.ap-identification-back .ap-content .ap-content-approvals .ap-approval-with-signature p {
+  font-family: "ArialBold";
+  margin-bottom: -5px;
+  margin-top: -5px;
+  font-size: 9px;
+  font-weight: bold;
+}
+
+.ap-identification-back .ap-content .ap-content-approvals .ap-approval-with-signature small {
+  font-family: "ArialRegular";
+  font-size: 8px;
+  font-weight: bold;
+}
+
+.ap-identification-back .ap-content .ap-content-approvals .ap-approval-without-signature {
+  text-align: center;
+}
+
+.ap-identification-back .ap-content .ap-content-approvals .ap-approval-without-signature p {
+  font-family: "ArialBold";
+  margin-bottom: -5px;
+  font-size: 9px;
+  font-weight: bold;
+  margin-top: 5px;
+}
+
+.ap-identification-back .ap-content .ap-content-approvals .ap-approval-without-signature small {
+  font-family: "ArialRegular";
+  font-size: 8px;
+  font-weight: bold;
+}
+
+.ap-identification-back .ap-content .ap-content-footer {
+  margin-top: 5px;
+  text-align: center;
+}
+
+.ap-identification-back .ap-content .ap-content-footer small {
+  font-family: "ArialBold";
+  font-weight: bold;
+  font-size: 8px;
+}
+
+.ap-identification-back .ap-content .ap-content-footer .ap-details {
+  margin-top: -8px;
+}
+
+.ap-identification-back .ap-content .ap-content-footer .ap-details small {
+  font-size: 8px;
+}
+
+.ap-identification-back .ap-content .ap-content-footer .ap-details-first {
+  margin-top: -4px;
+}
+
+.ap-identification-back .ap-content .ap-content-footer .ap-details-last {
+  font-family: "ArialItalic";
+  margin-top: -4px;
+  font-style: italic;
+}
+

@@ -1,0 +1,30 @@
+.ap-footer {
+
+    position: absolute;
+    top: 1120px;
+
+    .ap-tagline {
+
+        font-family: 'WhisperRegular';
+        font-size: 36px;
+        margin: 0px;
+    }
+
+    .ap-text {
+
+        font-family: 'BebasNeueRegular';
+        font-size: 16px;
+
+    }
+
+    .ap-seal {
+        text-align: center;
+        margin-top: 10px;
+
+        small {
+            font-weight: bold;
+            font-style: italic;
+        }
+    }
+
+}

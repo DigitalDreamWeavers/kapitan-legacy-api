@@ -1,0 +1,345 @@
+@font-face {
+  font-family: "ArialRegular";
+  src: url(/fonts/Arial-Regular.ttf?361060c71940cc7b86461fcdc511f9ad);
+}
+
+@font-face {
+  font-family: "ArialBold";
+  src: url(/fonts/Arial-Bold.ttf?cace6dc6ba96612734e1d1f03da1de0a);
+}
+
+.ql-align-justify {
+  text-align: justify !important;
+}
+
+.ql-align-center {
+  text-align: center !important;
+}
+
+.ql-align-right {
+  text-align: right !important;
+}
+
+.ql-indent-1 {
+  padding-left: 3em !important;
+}
+
+.ql-indent-2 {
+  padding-left: 6em !important;
+}
+
+.ql-indent-3 {
+  padding-left: 9em !important;
+}
+
+.ql-indent-4 {
+  padding-left: 12em !important;
+}
+
+.ql-indent-5 {
+  padding-left: 15em !important;
+}
+
+.ql-indent-6 {
+  padding-left: 18em !important;
+}
+
+.ql-indent-7 {
+  padding-left: 21em !important;
+}
+
+.ql-indent-8 {
+  padding-left: 24em !important;
+}
+
+.ql-indent-9 {
+  padding-left: 27em !important;
+}
+
+/* ==================================================
+    Component: Paper
+   ================================================== */
+
+.ap-paper {
+  font-family: serif;
+  position: relative;
+  box-sizing: border-box;
+  padding: 10px 32px;
+}
+
+.ap-paper-preview {
+  width: 8.5in;
+  margin: 10px auto;
+  border: 1px solid #E5E5E5;
+}
+
+.ap-paper-footer {
+  margin-top: 40px;
+  text-align: center;
+}
+
+.ap-new-paper {
+  page-break-before: always;
+}
+
+.ap-table {
+  border-collapse: collapse;
+  border-spacing: 0;
+  /* 2 */
+  width: 100%;
+  margin-top: 20px;
+}
+
+.ap-table td {
+  vertical-align: top;
+  padding-left: 10px;
+  padding-right: 10px;
+}
+
+.ap-mtop-50 {
+  margin-top: 50px;
+}
+
+.ap-mtop-45 {
+  margin-top: 45px;
+}
+
+.ap-mtop-40 {
+  margin-top: 40px;
+}
+
+.ap-mtop-35 {
+  margin-top: 35px;
+}
+
+.ap-mtop-30 {
+  margin-top: 30px;
+}
+
+.ap-mtop-25 {
+  margin-top: 25px;
+}
+
+.ap-mtop-20 {
+  margin-top: 20px;
+}
+
+.ap-mtop-15 {
+  margin-top: 15px;
+}
+
+.ap-mtop-10 {
+  margin-top: 10px;
+}
+
+.ap-mtop-5 {
+  margin-top: 5px;
+}
+
+.ap-header .ap-header-table {
+  width: 100%;
+  margin: 0 auto;
+}
+
+.ap-header .ap-header-table .ap-header-table td {
+  vertical-align: middle;
+}
+
+.ap-header .ap-header-table .ap-header-table-text {
+  text-align: center;
+}
+
+.ap-header .ap-header-table .ap-header-logo {
+  text-align: center;
+}
+
+.ap-header .ap-header-table .ap-header-republic {
+  font-family: "ArialBold";
+  font-size: 24px;
+  line-height: 6px;
+  letter-spacing: 2px;
+  margin-top: 30px;
+}
+
+.ap-header .ap-header-table .ap-header-city {
+  font-family: "ArialBold";
+  font-size: 24px;
+  line-height: 4px;
+  letter-spacing: 2px;
+}
+
+.ap-header .ap-header-table .ap-header-barangay {
+  font-family: "ArialBold";
+  font-size: 24px;
+  line-height: 4px;
+  letter-spacing: 2px;
+}
+
+.ap-header .ap-header-table .ap-header-office {
+  font-family: "ArialBold";
+  font-size: 28px;
+  letter-spacing: 2px;
+  margin-top: 40px;
+}
+
+.ap-header .ap-header-border {
+  text-align: center;
+}
+
+.ap-header .ap-header-border img {
+  width: 1200px;
+  height: 40px;
+}
+
+.ap-content {
+  padding-top: 0;
+  padding-bottom: 5px;
+  padding-left: 20px;
+  padding-right: 20px;
+}
+
+.ap-content .ap-content-watermark {
+  position: relative;
+  width: 100%;
+}
+
+.ap-content .ap-content-watermark img {
+  position: absolute;
+  opacity: 0.25;
+  /* Firefox, Chrome, Safari, Opera, IE >= 9 (preview) */
+  filter: alpha(opacity=25);
+  /* for <= IE 8 */
+  width: 750px;
+  height: 750px;
+  top: 125px;
+  left: 15%;
+  right: 0;
+  z-index: -1;
+}
+
+.ap-content .ap-content-heading {
+  margin-top: 20px;
+}
+
+.ap-content .ap-content-heading .ap-case-label {
+  font-family: "ArialRegular";
+  font-size: 18px !important;
+  font-style: italic;
+}
+
+.ap-content .ap-content-heading .ap-case-text {
+  font-family: "ArialBold";
+  font-size: 20px !important;
+  margin: 0px;
+}
+
+.ap-content .ap-content-heading .ap-against-text {
+  font-family: "ArialRegular";
+  font-size: 18px !important;
+  margin-left: 100px;
+}
+
+.ap-content .ap-content-heading .ap-against-label {
+  font-family: "ArialRegular";
+  font-size: 18px !important;
+  font-style: italic;
+}
+
+.ap-content .ap-content-heading .ap-against-name {
+  font-family: "ArialBold";
+  font-size: 26px !important;
+  margin: 0px;
+}
+
+.ap-content .ap-content-heading .ap-against-address {
+  font-family: "ArialBold";
+  font-size: 20px !important;
+  margin: 0px;
+}
+
+.ap-content .ap-content-body {
+  margin-top: 20px;
+}
+
+.ap-content .ap-content-body p {
+  font-family: "ArialRegular";
+  font-size: 24px;
+  text-align: justify;
+  margin: 0px !important;
+}
+
+.ap-content .ap-content-body p strong {
+  font-family: "ArialBold";
+}
+
+.ap-content .ap-content-body h1 {
+  font-family: "ArialRegular";
+  font-size: 40px;
+  font-weight: 500;
+  margin: 0px !important;
+}
+
+.ap-content .ap-content-body h1 strong {
+  font-family: "ArialBold";
+}
+
+.ap-content .ap-content-body h2 {
+  font-family: "ArialRegular";
+  font-size: 36px;
+  font-weight: 500;
+  margin: 0px !important;
+}
+
+.ap-content .ap-content-body h2 strong {
+  font-family: "ArialBold";
+}
+
+.ap-content .ap-content-body h3 {
+  font-family: "ArialRegular";
+  font-size: 28px;
+  font-weight: 500;
+  margin: 0px !important;
+}
+
+.ap-content .ap-content-body h3 strong {
+  font-family: "ArialBold";
+}
+
+.ap-content .ap-content-body h4 {
+  font-family: "ArialRegular";
+  font-size: 24px;
+  font-weight: 500;
+  margin: 0px !important;
+}
+
+.ap-content .ap-content-body h4 strong {
+  font-family: "ArialBold";
+}
+
+.ap-content .ap-content-body h5 {
+  font-family: "ArialRegular";
+  font-size: 22px;
+  font-weight: 500;
+  margin: 0px !important;
+}
+
+.ap-content .ap-content-body h5 strong {
+  font-family: "ArialBold";
+}
+
+.ap-content .ap-content-body h6 {
+  font-family: "ArialRegular";
+  font-size: 20px;
+  font-weight: 500;
+  margin: 0px !important;
+}
+
+.ap-content .ap-content-body h6 strong {
+  font-family: "ArialBold";
+}
+
+.ap-footer {
+  margin-top: 20px;
+  text-align: center;
+}
+

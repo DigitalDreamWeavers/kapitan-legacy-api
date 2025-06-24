@@ -1,0 +1,23 @@
+@font-face {
+    font-family: 'CambriaRegular';
+    src: url('../fonts/Cambria/Cambria-Regular.ttf')
+}
+
+@font-face {
+    font-family: 'CambriaBold';
+    src: url('../fonts/Cambria/Cambria-Bold.ttf')
+}
+
+@font-face {
+    font-family: 'LucidaCalligraphyItalic';
+    src: url('../fonts/LucidaCalligraphy/LucidaCalligraphy-Italic.ttf')
+}
+
+// Components - Advanced multi-part components with lots of possiblities
+@import './components/malabon/paper';
+@import './components/malabon/header';
+@import './components/malabon/sidebar';
+@import './components/malabon/content';
+@import './components/malabon/footer';
+
+@import './elements/quill';

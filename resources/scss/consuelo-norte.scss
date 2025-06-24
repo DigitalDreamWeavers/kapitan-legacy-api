@@ -1,0 +1,52 @@
+@font-face {
+    font-family: 'AlgerianRegular';
+    src: url('../fonts/Algerian/Algerian-Regular.ttf')
+}
+@font-face {
+    font-family: 'BrushScriptMTItalic';
+    src: url('../fonts/BrushScriptMT/BrushScriptMT-Italic.ttf')
+}
+@font-face {
+    font-family: 'BellMTItalic';
+    src: url('../fonts/BellMT/BellMT-Italic.ttf')
+}
+
+// Helpers - Set of variables and global functions
+@import './helpers/variables';
+@import './helpers/functions';
+@import './helpers/mixins';
+
+
+
+// Base - Holds all utilities and basic stylings
+@import './base/flex';
+@import './base/margin';
+@import './base/padding';
+@import './base/position';
+// @import './base/reboot';
+@import './base/utility';
+
+
+
+// Components - Advanced multi-part components with lots of possiblities
+@import './components/consuelo-norte/paper';
+@import './components/consuelo-norte/header';
+@import './components/consuelo-norte/sidebar';
+@import './components/consuelo-norte/content';
+@import './components/consuelo-norte/footer';
+
+
+
+// Elements - Micro elements
+@import './elements/table';
+@import './elements/list';
+@import './elements/chips';
+@import './elements/quill';
+@import './elements/text';
+
+
+
+// Grid - Divider of the content
+@import './grid/column';
+@import './grid/grid';
+@import './grid/width';

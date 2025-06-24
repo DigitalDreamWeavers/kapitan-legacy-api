@@ -1,0 +1,42 @@
+// Name:            Paper
+// Description:     Components to create paper size
+//
+// Component:       `ap-paper-landscape`
+//
+// Sub-objects:     `ap-paper-landscape-header`
+//                  `ap-paper-landscape-body`
+//                  `ap-paper-landscape-footer`
+//
+// ========================================================================
+
+
+// Variables
+// ========================================================================
+$paper-landscape-width:                     11.7in !default;
+$paper-margin-vertical:                     20px !default;
+$paper-margin-horizontal:                   20px !default;
+
+/* ==================================================
+    Component: Paper
+   ================================================== */
+
+.ap-paper-landscape{
+    position: relative;
+    box-sizing: border-box;
+    padding: $paper-margin-vertical $paper-margin-horizontal;
+}
+
+.ap-paper-landscape-preview{
+    width: $paper-landscape-width;
+    margin: 10px auto;
+    border: 1px solid #E5E5E5;
+}
+
+.ap-paper-landscape-footer{
+    margin-top: 40px;
+    text-align: center;
+}
+
+// .ap-new-paper{
+//     page-break-before: always;
+// }

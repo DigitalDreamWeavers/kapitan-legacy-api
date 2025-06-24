@@ -1,0 +1,28 @@
+@font-face {
+    font-family: 'BebasNeueRegular';
+    src: url('../fonts/BebasNeue/BebasNeue-Regular.ttf')
+}
+
+@font-face {
+    font-family: 'BebasNeueProBoldItalic';
+    src: url('../fonts/BebasNeue/BebasNeuePro-BoldItalic.ttf')
+}
+
+@font-face {
+    font-family: 'ArialRegular';
+    src: url('../fonts/Arial/Arial-Regular.ttf')
+}
+
+@font-face {
+    font-family: 'WhisperRegular';
+    src: url('../fonts/Whisper/Whisper-Regular.ttf')
+}
+
+// Components - Advanced multi-part components with lots of possiblities
+@import './components/santa-rita/paper';
+@import './components/santa-rita/header';
+@import './components/santa-rita/sidebar';
+@import './components/santa-rita/content';
+@import './components/santa-rita/footer';
+
+@import './elements/quill';

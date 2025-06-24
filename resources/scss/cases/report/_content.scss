@@ -1,0 +1,69 @@
+.ap-content {
+    // border: 1px solid black;
+    padding-top: 0;
+    padding-bottom: 25px;
+    padding-left: 5px;
+    padding-right: 5px;
+
+    margin-top: 10px;
+
+    .ap-table {
+        /* 1 */
+        border-collapse: collapse;
+        border-spacing: 0;
+        /* 2 */
+        width: 100%;
+
+        page-break-inside: auto;
+    }
+
+    .ap-table tr {
+        page-break-inside: avoid;
+        page-break-after: auto;
+    }
+
+    .ap-table th{
+        padding: 6px 6px;
+        text-align: left;
+        vertical-align: bottom;
+        /* 1 */
+        font-size: 11px;
+        font-weight: bold;
+        color: black;
+    }
+
+    .ap-table td{
+        font-family: 'ArialRegular';
+        padding: 6px 6px;
+        vertical-align: top;
+        color: black;
+        font-size: 18px;
+        // font-weight: lighter;
+    }
+
+    .ap-table-divider > tr:not(:first-child),
+    .ap-table-divider > :not(:first-child) > tr,
+    .ap-table-divider > :first-child > tr:not(:first-child){
+        border-top: 0.235px solid #E5E5E5
+    }
+
+    .ap-content-signature {
+        margin-top: 30px;
+
+        .ap-label {
+            font-family: 'ArialRegular';
+            font-size: 11px;
+        }
+
+        .ap-text {
+            font-family: 'ArialBold';
+            font-size: 14px;
+            margin-top: 28px;
+        }
+
+        .ap-position {
+            font-family: 'ArialRegular';
+            font-size: 12px;
+        }
+    }
+}

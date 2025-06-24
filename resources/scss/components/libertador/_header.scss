@@ -1,0 +1,45 @@
+.ap-header {
+
+    .ap-header-table {
+        width: 100%;
+        margin: 0 auto;
+
+        .ap-header-table td{
+            vertical-align: middle;
+        }
+        
+        .ap-header-table-text{
+            text-align: center;
+        }
+        
+        .ap-header-logo {
+            margin-top: 5px;
+            text-align: center;
+            // border: 1px solid black;
+        }
+        
+        .ap-header-republic {
+            font-size: 22px;
+            margin-top: 5px;
+            margin-bottom: 0px;
+            letter-spacing: 1px;
+        }
+        
+        .ap-header-city{
+            font-size: 22px;
+            margin-bottom: 0px;
+            margin-top: -5px;
+            letter-spacing: 1px;
+        }
+        
+        .ap-header-barangay {
+            font-size: 30px;
+            margin-bottom: 0px;
+            margin-top: -2px;
+            letter-spacing: 1px;
+            font-weight: bold;
+            color: #00d32d;
+        }
+    }
+}
+

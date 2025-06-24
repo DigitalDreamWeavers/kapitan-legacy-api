@@ -1,0 +1,50 @@
+<?php
+
+use Illuminate\Database\Migrations\Migration;
+use Illuminate\Database\Schema\Blueprint;
+use Illuminate\Support\Facades\Schema;
+
+class CreateCaseTypesTable extends Migration
+{
+    /**
+     * Run the migrations.
+     *
+     * @return void
+     */
+    public function up()
+    {
+        Schema::create('case_types', function (Blueprint $table) {
+            $table->bigIncrements('id');
+            
+			$table->string('code', 255);
+            $table->string('case_level',); // MEDIATION; CONCILIATION; CFA
+			$table->string('name', 255);
+            $table->text('description')->nullable();
+            $table->tinyInteger('enabled')->default(1);
+
+            $table->longText('view');
+            $table->longText('options')->nullable();
+            $table->longText('content')->nullable();   
+            $table->longText('inputs')->nullable();
+            $table->longText('tables')->nullable();
+			
+			// Default fields
+			$table->dateTime('created_at');
+			$table->bigInteger('created_by');
+			$table->dateTime('updated_at')->nullable();
+			$table->bigInteger('updated_by')->nullable();	
+			$table->dateTime('deleted_at')->nullable();
+			$table->bigInteger('deleted_by')->nullable();
+        });
+    }
+
+    /**
+     * Reverse the migrations.
+     *
+     * @return void
+     */
+    public function down()
+    {
+        Schema::dropIfExists('case_types');
+    }
+}

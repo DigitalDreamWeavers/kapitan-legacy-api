@@ -1,0 +1,275 @@
+@font-face {
+  font-family: "ArialRegular";
+  src: url(/fonts/Arial-Regular.ttf?361060c71940cc7b86461fcdc511f9ad);
+}
+
+@font-face {
+  font-family: "ArialBold";
+  src: url(/fonts/Arial-Bold.ttf?cace6dc6ba96612734e1d1f03da1de0a);
+}
+
+/* ==================================================
+    Component: Paper
+   ================================================== */
+
+.ap-paper {
+  font-family: serif;
+  position: relative;
+  box-sizing: border-box;
+  padding: 5px 5px;
+}
+
+.ap-paper-preview {
+  width: 8.5in;
+  margin: 10px auto;
+  border: 1px solid #E5E5E5;
+}
+
+.ap-paper-footer {
+  margin-top: 40px;
+  text-align: center;
+}
+
+.ap-new-paper {
+  page-break-before: always;
+}
+
+.ap-table {
+  border-collapse: collapse;
+  border-spacing: 0;
+  /* 2 */
+  width: 100%;
+  margin-top: 20px;
+}
+
+.ap-table td {
+  vertical-align: top;
+  padding-left: 10px;
+  padding-right: 10px;
+}
+
+.ap-mtop-50 {
+  margin-top: 50px;
+}
+
+.ap-mtop-45 {
+  margin-top: 45px;
+}
+
+.ap-mtop-40 {
+  margin-top: 40px;
+}
+
+.ap-mtop-35 {
+  margin-top: 35px;
+}
+
+.ap-mtop-30 {
+  margin-top: 30px;
+}
+
+.ap-mtop-25 {
+  margin-top: 25px;
+}
+
+.ap-mtop-20 {
+  margin-top: 20px;
+}
+
+.ap-mtop-15 {
+  margin-top: 15px;
+}
+
+.ap-mtop-10 {
+  margin-top: 10px;
+}
+
+.ap-mtop-5 {
+  margin-top: 5px;
+}
+
+thead {
+  display: table-header-group;
+}
+
+tfoot {
+  display: table-row-group;
+}
+
+tr {
+  page-break-inside: avoid;
+}
+
+table,
+tr,
+td,
+th,
+tbody,
+thead,
+tfoot,
+td div {
+  page-break-inside: avoid !important;
+}
+
+.ap-invoice-header .ap-title {
+  font-family: "ArialBold";
+  text-align: center;
+  letter-spacing: 5px;
+  color: #46a3db;
+}
+
+.ap-invoice-content {
+  margin-top: 30px;
+}
+
+.ap-invoice-content table {
+  width: 100%;
+  margin: 0 auto;
+}
+
+.ap-invoice-content table td {
+  vertical-align: top;
+  padding-left: 2px;
+}
+
+.ap-invoice-content .ap-label {
+  font-family: "ArialRegular";
+  color: #757575;
+  letter-spacing: 1px;
+}
+
+.ap-invoice-content .ap-text {
+  font-family: "ArialBold";
+  font-size: 18px;
+  margin-top: 1px;
+}
+
+.ap-invoice-content .ap-name {
+  font-family: "ArialBold";
+  font-size: 16px;
+  margin-top: 0;
+  margin-bottom: 0;
+}
+
+.ap-invoice-content .ap-position {
+  font-family: "ArialRegular";
+  font-size: 14px;
+  margin-top: 0;
+}
+
+.ap-invoice-content .ap-representative {
+  margin-top: 5px;
+}
+
+.ap-invoice-content .ap-attention {
+  margin-top: 5px;
+}
+
+.ap-invoice-content .ap-barangay {
+  font-family: "ArialBold";
+  font-size: 18px;
+  margin-top: 0;
+  margin-bottom: 0;
+}
+
+.ap-invoice-content .ap-city {
+  font-family: "ArialRegular";
+  margin-top: 0px;
+  font-size: 14px;
+}
+
+.ap-invoice-content .ap-text-invoice-total {
+  font-family: "ArialBold";
+  font-size: 32px;
+  color: #46a3db;
+  margin-top: 1px;
+}
+
+.ap-invoice-content .ap-service-inclusions {
+  margin-top: 30px;
+}
+
+.ap-invoice-content .ap-service-inclusions .ap-text {
+  font-family: "ArialRegular";
+  font-size: 16px;
+  text-align: justify;
+}
+
+.ap-invoice-content .ap-service-inclusions .ap-title {
+  text-align: center;
+  font-size: 16px;
+  color: #46a3db;
+  letter-spacing: 1px;
+}
+
+.ap-invoice-content .ap-service-inclusions .ap-table {
+  border-collapse: collapse;
+  border-spacing: 0;
+  width: 100%;
+}
+
+.ap-invoice-content .ap-service-inclusions .ap-table th {
+  font-family: "ArialBold";
+  padding: 8px 6px;
+  text-align: left;
+  vertical-align: top;
+  /* 1 */
+  font-size: 11px;
+  font-weight: bold;
+}
+
+.ap-invoice-content .ap-service-inclusions .ap-table td {
+  font-family: "ArialRegular";
+  padding: 8px 6px;
+  vertical-align: top;
+  font-size: 14px;
+}
+
+.ap-invoice-content .ap-service-inclusions .ap-table-divider > tr:not(:first-child),
+.ap-invoice-content .ap-service-inclusions .ap-table-divider > :not(:first-child) > tr,
+.ap-invoice-content .ap-service-inclusions .ap-table-divider > :first-child > tr:not(:first-child) {
+  border-top: 0.235px solid #999999;
+}
+
+.ap-invoice-content .ap-service-inclusions .ap-table-divider-bottom > tr:not(:first-child),
+.ap-invoice-content .ap-service-inclusions .ap-table-divider-bottom > :not(:first-child) > tr,
+.ap-invoice-content .ap-service-inclusions .ap-table-divider-bottom > :first-child > tr:not(:first-child) {
+  border-bottom: 0.235px solid #999999;
+}
+
+.ap-invoice-content .ap-service-inclusions .ap-table-striped > tr:nth-of-type(odd),
+.ap-invoice-content .ap-service-inclusions .ap-table-striped tbody tr:nth-of-type(odd) {
+  background: #F8F8F8;
+}
+
+.ap-invoice-content .ap-signature {
+  margin-top: 10px;
+}
+
+.ap-invoice-content .ap-signature p {
+  font-family: "ArialRegular";
+  font-size: 16px;
+  text-align: justify;
+}
+
+.ap-invoice-content .ap-signature .ap-assignatory {
+  margin-top: 30px;
+}
+
+.ap-invoice-content .ap-signature .ap-assignatory .ap-name {
+  margin-top: -10px;
+  font-family: "ArialBold";
+  font-size: 16px;
+}
+
+.ap-invoice-content .ap-signature .ap-assignatory small {
+  font-family: "ArialRegular";
+  font-size: 14px;
+}
+
+.ap-invoice-content .ap-signature .ap-assignatory .ap-image {
+  width: 20%;
+  margin-top: 5px;
+  margin-bottom: 0px;
+}
+

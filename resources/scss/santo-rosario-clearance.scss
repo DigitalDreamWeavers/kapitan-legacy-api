@@ -1,0 +1,28 @@
+@font-face {
+    font-family: 'BebasNeueRegular';
+    src: url('../fonts/BebasNeue/BebasNeue-Regular.ttf')
+}
+
+@font-face {
+    font-family: 'BebasNeueProBoldItalic';
+    src: url('../fonts/BebasNeue/BebasNeuePro-BoldItalic.ttf')
+}
+
+@font-face {
+    font-family: 'ArialRegular';
+    src: url('../fonts/Arial/Arial-Regular.ttf')
+}
+
+@font-face {
+    font-family: 'WhisperRegular';
+    src: url('../fonts/Whisper/Whisper-Regular.ttf')
+}
+
+// Components - Advanced multi-part components with lots of possiblities
+@import './components/santo-rosario/paper';
+@import './components/santo-rosario/header';
+@import './components/santo-rosario/sidebar';
+@import './components/santo-rosario/clearance/content';
+@import './components/santo-rosario/footer';
+
+@import './elements/quill';

@@ -1,0 +1,40 @@
+// Helpers - Set of variables and global functions
+@import './helpers/variables';
+@import './helpers/functions';
+@import './helpers/mixins';
+
+
+
+// Base - Holds all utilities and basic stylings
+@import './base/flex';
+@import './base/margin';
+@import './base/padding';
+@import './base/position';
+// @import './base/reboot';
+@import './base/utility';
+
+
+
+// Components - Advanced multi-part components with lots of possiblities
+@import './components/palanginan/_paper_landscape';
+@import './components/palanginan/paper';
+@import './components/palanginan/header';
+@import './components/palanginan/sidebar';
+@import './components/palanginan/content';
+@import './components/palanginan/footer';
+
+
+
+// Elements - Micro elements
+@import './elements/table';
+@import './elements/list';
+@import './elements/chips';
+@import './elements/quill';
+@import './elements/text';
+
+
+
+// Grid - Divider of the content
+@import './grid/column';
+@import './grid/grid';
+@import './grid/width';

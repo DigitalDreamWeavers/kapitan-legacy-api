@@ -1,0 +1,1726 @@
+@font-face {
+  font-family: "ArialRegular";
+  src: url(/fonts/Arial-Regular.ttf?361060c71940cc7b86461fcdc511f9ad);
+}
+
+@font-face {
+  font-family: "ArialItalic";
+  src: url(/fonts/Arial-Italic.ttf?02bce9f1940e7fe092818f37d244279f);
+}
+
+@font-face {
+  font-family: "ArialBold";
+  src: url(/fonts/Arial-Bold.ttf?cace6dc6ba96612734e1d1f03da1de0a);
+}
+
+/* Breakpoint
+   ================================================== */
+
+/* Typography
+   ================================================== */
+
+/* Color
+   ================================================== */
+
+/* Color Yiq
+   ================================================== */
+
+/* Border Radius
+   ================================================== */
+
+/* Box Shadow
+   ================================================== */
+
+/* Spacing
+   ================================================== */
+
+/* Control height
+   ================================================== */
+
+/* layer
+   ================================================== */
+
+/*
+ * It create modifiers using `theme-colors`
+ */
+
+/*
+ * It create modifiers using `theme-colors` with selectors (hover, active, focus)
+ */
+
+/*
+ * It create text color modifiers using `text-colors` 
+ */
+
+/*
+ * It create Outline modifiers using `theme-colors` with selectors (hover, active, focus)
+ */
+
+/*
+ * Mediq Queries
+ * for responsive design.
+ */
+
+/*
+ * Mediq Queries Portrait
+ * for responsive design.
+ */
+
+/*
+ * Clearfix
+ * To allow a container wraps it's floated and absolute children.
+ */
+
+/*
+ * create equal widths with breakpoints
+ */
+
+/*
+ * Create a single width with breakpoints
+ */
+
+/*
+ * Create pixel based widths
+ */
+
+/*
+ * Create column width modifiers
+ */
+
+/*
+ * Create flex alignment utilities
+ */
+
+/* ========================================================================
+   Component: Flex
+ ========================================================================== */
+
+.ap-flex {
+  display: flex;
+}
+
+.ap-flex-inline {
+  display: inline-flex;
+}
+
+/*
+ * Remove pseudo elements created by micro clearfix as precautions
+ */
+
+.ap-flex::before,
+.ap-flex::after,
+.ap-flex-inline::before,
+.ap-flex-inline::after {
+  display: none;
+}
+
+/* Alignment
+ ========================================================================== */
+
+/*
+ * Align items along the main axis of the current line of the flex container.
+ * Row: Horizontal
+ */
+
+.ap-flex-left {
+  justify-content: flex-start;
+}
+
+.ap-flex-center {
+  justify-content: center;
+}
+
+.ap-flex-right {
+  justify-content: flex-end;
+}
+
+.ap-flex-between {
+  justify-content: space-between;
+}
+
+.ap-flex-around {
+  justify-content: space-around;
+}
+
+@media screen and (min-width: 640px) {
+  .ap-flex-left\@s {
+    justify-content: flex-start;
+  }
+
+  .ap-flex-center\@s {
+    justify-content: center;
+  }
+
+  .ap-flex-right\@s {
+    justify-content: flex-end;
+  }
+
+  .ap-flex-between\@s {
+    justify-content: space-between;
+  }
+
+  .ap-flex-around\@s {
+    justify-content: space-around;
+  }
+}
+
+@media screen and (min-width: 960px) {
+  .ap-flex-left\@m {
+    justify-content: flex-start;
+  }
+
+  .ap-flex-center\@m {
+    justify-content: center;
+  }
+
+  .ap-flex-right\@m {
+    justify-content: flex-end;
+  }
+
+  .ap-flex-between\@m {
+    justify-content: space-between;
+  }
+
+  .ap-flex-around\@m {
+    justify-content: space-around;
+  }
+}
+
+@media screen and (min-width: 1200px) {
+  .ap-flex-left\@l {
+    justify-content: flex-start;
+  }
+
+  .ap-flex-center\@l {
+    justify-content: center;
+  }
+
+  .ap-flex-right\@l {
+    justify-content: flex-end;
+  }
+
+  .ap-flex-between\@l {
+    justify-content: space-between;
+  }
+
+  .ap-flex-around\@l {
+    justify-content: space-around;
+  }
+}
+
+@media screen and (min-width: 1600px) {
+  .ap-flex-left\@xl {
+    justify-content: flex-start;
+  }
+
+  .ap-flex-center\@xl {
+    justify-content: center;
+  }
+
+  .ap-flex-right\@xl {
+    justify-content: flex-end;
+  }
+
+  .ap-flex-between\@xl {
+    justify-content: space-between;
+  }
+
+  .ap-flex-around\@xl {
+    justify-content: space-around;
+  }
+}
+
+/*
+ * Align items in the cross of the current line of the flex container
+ * Row: Vertical
+ */
+
+.ap-flex-stretch {
+  align-items: stretch;
+}
+
+.ap-flex-top {
+  align-items: flex-start;
+}
+
+.ap-flex-middle {
+  align-items: center;
+}
+
+.ap-flex-bottom {
+  align-items: flex-end;
+}
+
+/* Direction
+ ========================================================================== */
+
+.ap-flex-row {
+  flex-direction: row;
+}
+
+.ap-flex-row-reverse {
+  flex-direction: row-reverse;
+}
+
+.ap-flex-column {
+  flex-direction: column;
+}
+
+.ap-flex-column-reverse {
+  flex-direction: column-reverse;
+}
+
+/* Wrap
+ ========================================================================== */
+
+.ap-flex-nowrap {
+  flex-wrap: nowrap;
+}
+
+.ap-flex-wrap {
+  flex-wrap: wrap;
+}
+
+.ap-flex-wrap-reverse {
+  flex-wrap: wrap-reverse;
+}
+
+.ap-flex-wrap-stretch {
+  align-content: stretch;
+}
+
+.ap-flex-wrap-top {
+  align-content: flex-start;
+}
+
+.ap-flex-wrap-middle {
+  align-content: center;
+}
+
+.ap-flex-wrap-bottom {
+  align-content: flex-end;
+}
+
+.ap-flex-wrap-between {
+  align-content: space-between;
+}
+
+.ap-flex-wrap-around {
+  align-content: space-around;
+}
+
+/* Item Ordering
+ ========================================================================== */
+
+.ap-flex-first {
+  order: -1;
+}
+
+.ap-flex-last {
+  order: 99;
+}
+
+@media screen and (min-width: 640px) {
+  .ap-flex-first\@s {
+    order: -1;
+  }
+
+  .ap-flex-last\@s {
+    order: 99;
+  }
+}
+
+@media screen and (min-width: 960px) {
+  .ap-flex-first\@m {
+    order: -1;
+  }
+
+  .ap-flex-last\@m {
+    order: 99;
+  }
+}
+
+@media screen and (min-width: 1200px) {
+  .ap-flex-first\@l {
+    order: -1;
+  }
+
+  .ap-flex-last\@l {
+    order: 99;
+  }
+}
+
+@media screen and (min-width: 1600px) {
+  .ap-flex-first\@xl {
+    order: -1;
+  }
+
+  .ap-flex-last\@xl {
+    order: 99;
+  }
+}
+
+/* Item Dimensions
+ ========================================================================== */
+
+/*
+ * Initial: 0 1 auto
+ * Content dimensions, but shrinks
+ */
+
+/*
+ * No flex: 0 0 auto
+ * Content dimensions
+ */
+
+.ap-flex-none {
+  flex: none;
+}
+
+/*
+ * Relative flex 1 1 auto
+ * Space is allocated considering content
+ */
+
+.ap-flex-auto {
+  flex: auto;
+}
+
+/*
+ * Absolute Flex: 1 1 0%
+ * Space is allocated solely based on flex
+ */
+
+.ap-flex-1 {
+  flex: 1;
+}
+
+/* ==================================================
+    Component: Margin
+   ================================================== */
+
+/*
+ * Default
+ */
+
+.ap-margin {
+  margin-bottom: 20px !important;
+}
+
+* + .ap-margin {
+  margin-top: 20px !important;
+}
+
+.ap-margin-top {
+  margin-top: 20px !important;
+}
+
+.ap-margin-bottom {
+  margin-bottom: 20px !important;
+}
+
+.ap-margin-left {
+  margin-left: 20px !important;
+}
+
+.ap-margin-right {
+  margin-right: 20px !important;
+}
+
+/*
+ * Extra Small
+ */
+
+.ap-margin-xsmall {
+  margin-bottom: 5px !important;
+}
+
+* + .ap-margin-xsmall {
+  margin-top: 5px !important;
+}
+
+.ap-margin-xsmall-top {
+  margin-top: 5px !important;
+}
+
+.ap-margin-xsmall-bottom {
+  margin-bottom: 5px !important;
+}
+
+.ap-margin-xsmall-left {
+  margin-left: 5px !important;
+}
+
+.ap-margin-xsmall-right {
+  margin-right: 5px !important;
+}
+
+/*
+ * Small
+ */
+
+.ap-margin-small {
+  margin-bottom: 10px !important;
+}
+
+* + .ap-margin-small {
+  margin-top: 10px !important;
+}
+
+.ap-margin-small-top {
+  margin-top: 10px !important;
+}
+
+.ap-margin-small-bottom {
+  margin-bottom: 10px !important;
+}
+
+.ap-margin-small-left {
+  margin-left: 10px !important;
+}
+
+.ap-margin-small-right {
+  margin-right: 10px !important;
+}
+
+/*
+ * Medium
+ */
+
+.ap-margin-medium {
+  margin-bottom: 40px !important;
+}
+
+* + .ap-margin-medium {
+  margin-top: 40px !important;
+}
+
+.ap-margin-medium-top {
+  margin-top: 40px !important;
+}
+
+.ap-margin-medium-bottom {
+  margin-bottom: 40px !important;
+}
+
+.ap-margin-medium-left {
+  margin-left: 40px !important;
+}
+
+.ap-margin-medium-right {
+  margin-right: 40px !important;
+}
+
+/*
+ * Large
+ */
+
+.ap-margin-large {
+  margin-bottom: 40px !important;
+}
+
+* + .ap-margin-large {
+  margin-top: 40px !important;
+}
+
+.ap-margin-large-top {
+  margin-top: 40px !important;
+}
+
+.ap-margin-large-bottom {
+  margin-bottom: 40px !important;
+}
+
+.ap-margin-large-left {
+  margin-left: 40px !important;
+}
+
+.ap-margin-large-right {
+  margin-right: 40px !important;
+}
+
+/* Desktop and bigger */
+
+@media screen and (min-width: 1200px) {
+  .ap-margin-large {
+    margin-bottom: 70px !important;
+  }
+
+  * + .ap-margin-large {
+    margin-top: 70px !important;
+  }
+
+  .ap-margin-large-top {
+    margin-top: 70px !important;
+  }
+
+  .ap-margin-large-bottom {
+    margin-bottom: 70px !important;
+  }
+
+  .ap-margin-large-left {
+    margin-left: 70px !important;
+  }
+
+  .ap-margin-large-right {
+    margin-right: 70px !important;
+  }
+}
+
+/*
+ * Large
+ */
+
+.ap-margin-xlarge {
+  margin-bottom: 70px !important;
+}
+
+* + .ap-margin-xlarge {
+  margin-top: 70px !important;
+}
+
+.ap-margin-xlarge-top {
+  margin-top: 70px !important;
+}
+
+.ap-margin-xlarge-bottom {
+  margin-bottom: 70px !important;
+}
+
+.ap-margin-xlarge-left {
+  margin-left: 70px !important;
+}
+
+.ap-margin-xlarge-right {
+  margin-right: 70px !important;
+}
+
+/* Desktop and bigger */
+
+@media screen and (min-width: 1200px) {
+  .ap-margin-xlarge {
+    margin-bottom: 140px !important;
+  }
+
+  * + .ap-margin-xlarge {
+    margin-top: 140px !important;
+  }
+
+  .ap-margin-xlarge-top {
+    margin-top: 140px !important;
+  }
+
+  .ap-margin-xlarge-bottom {
+    margin-bottom: 140px !important;
+  }
+
+  .ap-margin-xlarge-left {
+    margin-left: 140px !important;
+  }
+
+  .ap-margin-xlarge-right {
+    margin-right: 140px !important;
+  }
+}
+
+/* Remove Margin
+   ================================================== */
+
+.ap-margin-remove {
+  margin: 0 !important;
+}
+
+.ap-margin-remove-top {
+  margin-top: 0 !important;
+}
+
+.ap-margin-remove-bottom {
+  margin-bottom: 0 !important;
+}
+
+.ap-margin-remove-left {
+  margin-left: 0 !important;
+}
+
+.ap-margin-remove-right {
+  margin-right: 0 !important;
+}
+
+.ap-margin-remove-vertical {
+  margin-top: 0 !important;
+  margin-bottom: 0 !important;
+}
+
+.ap-margin-remove-adjacent + * {
+  margin-top: !important;
+}
+
+/* Auto Margin
+   ================================================== */
+
+.ap-margin-auto {
+  margin-left: auto !important;
+  margin-right: auto !important;
+}
+
+.ap-margin-auto-top {
+  margin-top: auto !important;
+}
+
+.ap-margin-auto-bottom {
+  margin-bottom: auto !important;
+}
+
+.ap-margin-auto-left {
+  margin-left: auto !important;
+}
+
+.ap-margin-auto-right {
+  margin-right: auto !important;
+}
+
+.ap-margin-auto-vertical {
+  margin-top: auto !important;
+  margin-bottom: auto !important;
+}
+
+/* ==================================================
+    Component: Padding
+   ================================================== */
+
+.ap-padding {
+  padding: 30px !important;
+}
+
+/* Desktop and bigger */
+
+@media screen and (min-width: 1200px) {
+  .ap-padding {
+    padding: 40px !important;
+  }
+}
+
+/* Small
+   ================================================== */
+
+.ap-padding-small {
+  padding: 15px !important;
+}
+
+/* Large
+   ================================================== */
+
+.ap-padding-large {
+  padding: 30px !important;
+}
+
+/* Desktop and bigger */
+
+@media screen and (min-width: 1200px) {
+  .ap-padding-large {
+    padding: 70px !important;
+  }
+}
+
+/* Remove
+   ================================================== */
+
+.ap-padding-remove {
+  padding: 0 !important;
+}
+
+.ap-padding-remove-top {
+  padding-top: 0 !important;
+}
+
+.ap-padding-remove-bottom {
+  padding-bottom: 0 !important;
+}
+
+.ap-padding-remove-left {
+  padding-left: 0 !important;
+}
+
+.ap-padding-remove-right {
+  padding-right: 0 !important;
+}
+
+.ap-padding-remove-vertical {
+  padding-top: 0 !important;
+  padding-bottom: 0 !important;
+}
+
+.ap-padding-remove-horizontal {
+  padding-left: 0 !important;
+  padding-right: 0 !important;
+}
+
+/* ========================================================================
+   Component: Position
+ ========================================================================== */
+
+/* Directions
+ ========================================================================== */
+
+[class*=ap-position-top],
+[class*=ap-position-bottom],
+[class*=ap-position-left],
+[class*=ap-position-right],
+[class*=ap-position-center] {
+  position: absolute !important;
+}
+
+/* Edges
+ ========================================================================== */
+
+/* Don't use `width: 100%` because it is wrong if the parent has padding. */
+
+.ap-position-top {
+  top: 0;
+  left: 0;
+  right: 0;
+}
+
+.ap-position-bottom {
+  bottom: 0;
+  left: 0;
+  right: 0;
+}
+
+.ap-position-left {
+  top: 0;
+  bottom: 0;
+  left: 0;
+}
+
+.ap-position-right {
+  top: 0;
+  bottom: 0;
+  right: 0;
+}
+
+/* Corners
+ ========================================================================== */
+
+.ap-position-top-left {
+  top: 0;
+  left: 0;
+}
+
+.ap-position-top-right {
+  top: 0;
+  right: 0;
+}
+
+.ap-position-bottom-left {
+  bottom: 0;
+  left: 0;
+}
+
+.ap-position-bottom-right {
+  bottom: 0;
+  right: 0;
+}
+
+/*
+ * Center
+ * 1. Fix text wrapping if content is larger than 50% of the container (Not working in Firefox)
+ * 2. Fix text wrapping for Firefox
+ */
+
+.ap-position-center {
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  /* 1 */
+  display: table;
+  /* 2 */
+  width: -moz-max-content;
+  max-width: 100%;
+  box-sizing: border-box;
+}
+
+/* Vertical */
+
+[class*=ap-position-center-left],
+[class*=ap-position-center-right] {
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+.ap-position-center-left {
+  left: 0;
+}
+
+.ap-position-center-right {
+  right: 0;
+}
+
+.ap-position-center-left-out {
+  right: 100%;
+  width: -webkit-max-content;
+  width: -moz-max-content;
+  width: max-content;
+}
+
+.ap-position-center-right-out {
+  left: 100%;
+  width: -webkit-max-content;
+  width: -moz-max-content;
+  width: max-content;
+}
+
+/* Horizontal */
+
+.ap-position-top-center,
+.ap-position-bottom-center {
+  left: 50%;
+  transform: translateX(-50%);
+  /* 1 */
+  display: table;
+  /* 2 */
+  width: -moz-max-content;
+  max-width: 100%;
+  box-sizing: border-box;
+}
+
+.ap-position-top-center {
+  top: 0;
+}
+
+.ap-position-bottom-center {
+  bottom: 0;
+}
+
+/* Cover
+ ========================================================================== */
+
+.ap-position-cover {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  right: 0;
+}
+
+/* Utility
+ ========================================================================== */
+
+.ap-position-relative {
+  position: relative !important;
+}
+
+.ap-position-absolute {
+  position: absolute !important;
+}
+
+.ap-position-fixed {
+  position: fixed !important;
+}
+
+.ap-position-z-index {
+  z-index: 1;
+}
+
+/* Margin modifier
+ ========================================================================== */
+
+/*
+ * Small
+ */
+
+.ap-position-small {
+  margin: 30px;
+}
+
+.ap-position-small.ap-position-center {
+  transform: translate(-50%, -50%) translate(-30px, -30px);
+}
+
+.ap-position-small[class*=ap-position-center-left],
+.ap-position-small[class*=ap-position-center-right] {
+  transform: translateY(-50%) translateY(-30px);
+}
+
+.ap-position-small.ap-position-top-center,
+.ap-position-small.ap-position-bottom-center {
+  transform: translateX(-50%) translateX(-30px);
+}
+
+/*
+ * Medium
+ */
+
+.ap-position-medium {
+  margin: 40px;
+}
+
+.ap-position-medium.ap-position-center {
+  transform: translate(-50%, -50%) translate(-40px, -40px);
+}
+
+.ap-position-medium[class*=ap-position-center-left],
+.ap-position-medium[class*=ap-position-center-right] {
+  transform: translateY(-50%) translateY(-40px);
+}
+
+.ap-position-medium.ap-position-top-center,
+.ap-position-medium.ap-position-bottom-center {
+  transform: translateX(-50%) translateX(-40px);
+}
+
+/*
+ * Large
+ */
+
+.ap-position-large {
+  margin: 30px;
+}
+
+.ap-position-large.ap-position-center {
+  transform: translate(-50%, -50%) translate(-30px, -30px);
+}
+
+.ap-position-large[class*=ap-position-center-left],
+.ap-position-large[class*=ap-position-center-right] {
+  transform: translateY(-50%) translateY(-30px);
+}
+
+.ap-position-large.ap-position-top-center,
+.ap-position-large.ap-position-bottom-center {
+  transform: translateX(-50%) translateX(-30px);
+}
+
+/* Desktop and bigger */
+
+@media screen and (min-width: 1200px) {
+  .ap-position-large {
+    margin: 50px;
+  }
+
+  .ap-position-large.ap-position-center {
+    transform: translate(-50%, -50%) translate(-50px, -50px);
+  }
+
+  .ap-position-large[class*=ap-position-center-left],
+  .ap-position-large[class*=ap-position-center-right] {
+    transform: translateY(-50%) translateY(-50px);
+  }
+
+  .ap-position-large.ap-position-top-center,
+  .ap-position-large.ap-position-bottom-center {
+    transform: translateX(-50%) translateX(-50px);
+  }
+}
+
+/* ========================================================================
+   Component: Utility
+ ========================================================================== */
+
+/* Panel
+ ========================================================================== */
+
+.ap-panel {
+  position: relative;
+  box-sizing: border-box;
+  background-color: #f9f9f9;
+}
+
+/*
+ * Micro clearfix
+ */
+
+.ap-panel:before,
+.ap-panel:after {
+  content: "";
+  display: table;
+}
+
+.ap-panel:after {
+  clear: both;
+}
+
+/*
+ * Remove margin from the last-child
+ */
+
+.ap-panel > :last-child {
+  margin-bottom: 0;
+}
+
+/*
+ *
+ */
+
+.ap-panel-scrollable {
+  height: 170px;
+  padding: 10px;
+  border: 1px solid #E5E5E5;
+  overflow: auto;
+  -webkit-overflow-scrolling: touch;
+  resize: both;
+}
+
+/* Cleafix
+ ========================================================================== */
+
+/*
+ * 1. `table-cell` is used with `::before` because `table` creates a 1px gap when it becomse a flex item, only in Webkit
+ * `table` is used again with `::after` because `clear` only works with block elements.
+ * Note: `display: block` with `overflow: hidden` is currently not working in the latest Safari
+ */
+
+.ap-clearfix:before,
+.ap-clearfix:after {
+  content: "";
+  display: table;
+}
+
+.ap-clearfix:after {
+  clear: both;
+}
+
+/* Float
+ ========================================================================== */
+
+/*
+ * 1. Prevent content overflow
+ */
+
+.ap-float-left {
+  float: left;
+}
+
+.ap-float-right {
+  float: right;
+}
+
+/* 1 */
+
+[class*=ap-float-] {
+  max-width: 100%;
+}
+
+/* Overflow
+ ========================================================================== */
+
+.ap-overflow-hidden {
+  overflow: hidden;
+}
+
+/*
+ * Enable scrollbars  if content is clipped
+ * Note: firefox ignores `padding-bottom` for the scrollable overflow https://bugzilla.mozilla.org/show_bug.cgi?id=748518
+ */
+
+.ap-overflow-auto {
+  overflow: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+.ap-overflow-auto > :last-child {
+  margin-bottom: 0;
+}
+
+/* Resize
+ ========================================================================== */
+
+/* Display
+ ========================================================================== */
+
+.ap-display-block {
+  display: block !important;
+}
+
+.ap-display-inline {
+  display: inline !important;
+}
+
+.ap-display-inline-block {
+  display: inline-block !important;
+}
+
+.ap-display-none {
+  display: none;
+}
+
+/* Inline
+ ========================================================================== */
+
+/*
+ * 1. Container fits its content
+ * 2. Create position context
+ * 3. Prevent content overflow
+ * 4. Behave like most inline-block elements
+ * 5. Foce hardware accelaration without creating a new stacking context
+ *    to fix 1px glitch when combined with overlays and transitions in Webkit
+ * 6. Clip child elements
+ */
+
+/* Responsive objects
+ ========================================================================== */
+
+/*
+ * Preserve original dimensions
+ * Because `img`, `video`, `canvas` and `audio` are already responsive by default, see the Reboot component
+ */
+
+.ap-preserve-width,
+.ap-preserve-width audio,
+.ap-preserve-width canvas,
+.ap-preserve-width img,
+.ap-preserve-width svg,
+.ap-preserve-width video {
+  max-width: none;
+}
+
+/*
+ * Responsiveness
+ * Corrects `max-width` and `max-height` behavior if padding and border are used
+ */
+
+.ap-responsive-width,
+.ap-responsive-height {
+  box-sizing: border-box;
+}
+
+/*
+ * 1. Set a maximum width `important` needed to override `ap-preserve-width img`
+ * 2. Auto scale the height. Only needed if `height` attribute is present
+ */
+
+.ap-responsive-width {
+  /* 1 */
+  max-width: 100% !important;
+  /* 2 */
+  height: auto;
+}
+
+/* Border
+ ========================================================================== */
+
+.ap-border-circle {
+  border-radius: 50%;
+}
+
+.ap-border-pill {
+  border-radius: 500px;
+}
+
+.ap-border-rounded {
+  border-radius: 5px;
+}
+
+/*
+ * Fix `overflow: hidden` to be ignored with border-radius and CSS transforms in Webkit 
+ */
+
+.ap-inline-clip[class*=ap-border-] {
+  -webkit-transform: translateZ(0);
+}
+
+/* Box-shadow
+ ========================================================================== */
+
+.ap-box-shadow-small {
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.ap-box-shadow-medium {
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.12);
+}
+
+.ap-box-shadow-large {
+  box-shadow: 0 14px 25px rgba(0, 0, 0, 0.16);
+}
+
+.ap-box-shadow-xlarge {
+  box-shadow: 0 28px 50px rgba(0, 0, 0, 0.16);
+}
+
+/*
+ * Hover
+ */
+
+[class*=ap-box-shadow-hover] {
+  transition: box-shadow 0.1s ease-in-out;
+}
+
+.ap-box-shadow-hover-small:hover {
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.ap-box-shadow-hover-medium:hover {
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.12);
+}
+
+.ap-box-shadow-hover-large:hover {
+  box-shadow: 0 14px 25px rgba(0, 0, 0, 0.16);
+}
+
+.ap-box-shadow-hover-xlarge:hover {
+  box-shadow: 0 28px 50px rgba(0, 0, 0, 0.16);
+}
+
+/* Disabled State
+ ========================================================================== */
+
+.ap-disabled {
+  pointer-events: none;
+}
+
+/* Drag State
+ ========================================================================== */
+
+.ap-drag,
+.ap-drag * {
+  cursor: move;
+}
+
+/* 2 */
+
+.ap-drag iframe {
+  pointer-events: none;
+}
+
+/* Dragover State
+ ========================================================================== */
+
+/*
+ * Create a box-shadow when dragging a file over the upload area
+ */
+
+.ap-dragover {
+  box-shadow: 0 0 20px rgba(100, 100, 100, 0.3);
+}
+
+/* Point State
+ ========================================================================== */
+
+.ap-point,
+.ap-point * {
+  cursor: pointer;
+}
+
+/* Pointover State
+ ========================================================================== */
+
+/*
+ * Create a box-shadow when pointing a file over the upload area
+ */
+
+.ap-pointover {
+  box-shadow: 0 0 20px rgba(100, 100, 100, 0.3);
+}
+
+/* Text Overflow
+ ========================================================================== */
+
+.ap-text-ellipsis {
+  display: block;
+  display: -webkit-box;
+  max-width: 400px;
+  height: 66px;
+  margin: 0 auto;
+  font-size: 16px;
+  line-height: 1.5;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.ap-text-bold {
+  font-weight: bold;
+}
+
+/* ==================================================
+    Component: Paper
+   ================================================== */
+
+.ap-paper {
+  font-family: serif;
+  position: relative;
+  box-sizing: border-box;
+  padding: 10px 10px;
+}
+
+.ap-paper-preview {
+  width: 8.5in;
+  margin: 10px auto;
+  border: 1px solid #E5E5E5;
+}
+
+.ap-paper-footer {
+  margin-top: 40px;
+  text-align: center;
+}
+
+.ap-new-paper {
+  page-break-before: always;
+}
+
+.ap-identification {
+  width: 470px;
+  height: 290px;
+  margin: auto;
+  margin-top: 10px;
+  margin-left: 10px;
+  border: 1px solid black;
+  border-radius: 10px;
+}
+
+.ap-identification .ap-header {
+  margin-top: 5px;
+  margin-bottom: 0;
+}
+
+.ap-identification .ap-header .ap-header-table {
+  width: 100%;
+}
+
+.ap-identification .ap-header .ap-header-table .ap-header-table td {
+  vertical-align: middle;
+}
+
+.ap-identification .ap-header .ap-header-table .ap-header-table-text {
+  text-align: center;
+}
+
+.ap-identification .ap-header .ap-header-table .ap-header-logo {
+  text-align: center;
+}
+
+.ap-identification .ap-header .ap-header-table .ap-header-republic {
+  font-family: "ArialBold";
+  font-size: 12px;
+  line-height: 2px;
+  font-weight: bold;
+}
+
+.ap-identification .ap-header .ap-header-table .ap-header-city {
+  font-family: "ArialBold";
+  font-size: 11px;
+  line-height: 2px;
+  font-weight: bold;
+}
+
+.ap-identification .ap-header .ap-header-table .ap-header-barangay {
+  font-family: "ArialBold";
+  font-size: 16px;
+  font-weight: bold;
+  line-height: 2px;
+}
+
+.ap-identification .ap-header .ap-header-table .ap-header-title {
+  font-family: "ArialBold";
+  font-size: 11px;
+  font-weight: bold;
+  line-height: 2px;
+}
+
+.ap-identification-front .ap-content {
+  margin-top: 5px;
+}
+
+.ap-identification-front .ap-content .ap-content-watermark {
+  position: relative;
+  width: 100%;
+}
+
+.ap-identification-front .ap-content .ap-content-watermark img {
+  position: absolute;
+  opacity: 0.15;
+  /* Firefox, Chrome, Safari, Opera, IE >= 9 (preview) */
+  filter: alpha(opacity=15);
+  /* for <= IE 8 */
+  width: 140px;
+  height: 140px;
+  top: 0;
+  left: 63px;
+  right: 0;
+  z-index: 9999;
+}
+
+.ap-identification-front .ap-content .ap-content-table {
+  width: 100%;
+  border-spacing: 0px;
+}
+
+.ap-identification-front .ap-content .ap-content-table td {
+  vertical-align: top;
+  padding: 5px 5px;
+}
+
+.ap-identification-front .ap-content .ap-content-photo {
+  text-align: center;
+}
+
+.ap-identification-front .ap-content .ap-content-photo img {
+  width: 120px;
+  height: 120px;
+  border: 0.5px solid #999999;
+  border-radius: 5px;
+  box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+}
+
+.ap-identification-front .ap-content .ap-content-signature {
+  text-align: center;
+}
+
+.ap-identification-front .ap-content .ap-content-signature .ap-line {
+  margin-top: 30px;
+  width: 100%;
+  border-top: 1px solid black;
+}
+
+.ap-identification-front .ap-content .ap-content-signature small {
+  font-family: "ArialBold";
+  font-size: 10px;
+  letter-spacing: -1px;
+}
+
+.ap-identification-front .ap-content .ap-content-details {
+  padding-left: 5px;
+  padding-right: 5px;
+  text-align: center;
+}
+
+.ap-identification-front .ap-content .ap-content-details .ap-name small {
+  font-family: "ArialItalic";
+  font-size: 8px;
+  font-style: italic;
+}
+
+.ap-identification-front .ap-content .ap-content-details .ap-name p {
+  font-family: "ArialBold";
+  margin-top: 0px;
+  margin-bottom: -5px;
+  font-size: 16px;
+  font-weight: bold;
+  letter-spacing: -1px;
+}
+
+.ap-identification-front .ap-content .ap-content-details .ap-other {
+  margin-top: 5px;
+}
+
+.ap-identification-front .ap-content .ap-content-details .ap-other small {
+  font-family: "ArialItalic";
+  font-size: 8px;
+  font-style: italic;
+}
+
+.ap-identification-front .ap-content .ap-content-details .ap-other p {
+  font-family: "ArialBold";
+  margin-top: 0px;
+  margin-bottom: -5px;
+  font-size: 13px;
+  font-weight: bold;
+  letter-spacing: -1px;
+}
+
+.ap-identification-front .ap-content .ap-content-details .ap-signature {
+  text-align: center;
+}
+
+.ap-identification-front .ap-content .ap-content-details .ap-signature .ap-line {
+  margin-top: 15px;
+  width: 100%;
+  border-top: 1px solid #999999;
+}
+
+.ap-identification-front .ap-content .ap-content-details .ap-signature small {
+  font-family: "ArialItalic";
+  font-size: 8px;
+  font-style: italic;
+}
+
+.ap-identification-back .ap-content {
+  margin-top: 5px;
+}
+
+.ap-identification-back .ap-content h3 {
+  font-family: "ArialBold";
+  text-align: center;
+  font-size: 12px;
+  text-decoration: underline;
+  font-weight: bold;
+}
+
+.ap-identification-back .ap-content .ap-content-watermark {
+  position: relative;
+  width: 100%;
+}
+
+.ap-identification-back .ap-content .ap-content-watermark img {
+  position: absolute;
+  opacity: 0.15;
+  /* Firefox, Chrome, Safari, Opera, IE >= 9 (preview) */
+  filter: alpha(opacity=15);
+  /* for <= IE 8 */
+  width: 175px;
+  height: 175px;
+  top: 25px;
+  left: 150px;
+  right: 0;
+  z-index: 9999;
+}
+
+.ap-identification-back .ap-content .ap-content-table {
+  width: 100%;
+  border-spacing: 0px;
+}
+
+.ap-identification-back .ap-content .ap-content-table td {
+  vertical-align: top;
+  padding: 5px 5px;
+}
+
+.ap-identification-back .ap-content .ap-content-details {
+  padding: 3px 3px;
+  margin: 6px 6px;
+  border-radius: 5px;
+  background-color: white;
+}
+
+.ap-identification-back .ap-content .ap-content-details .ap-name small {
+  font-family: "ArialItalic";
+  font-size: 8px;
+  font-style: italic;
+}
+
+.ap-identification-back .ap-content .ap-content-details .ap-name p {
+  font-family: "ArialBold";
+  margin: 0;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.ap-identification-back .ap-content .ap-content-details .ap-other {
+  margin-top: 1px;
+}
+
+.ap-identification-back .ap-content .ap-content-details .ap-other table {
+  width: 100%;
+  border-spacing: 0px;
+}
+
+.ap-identification-back .ap-content .ap-content-details .ap-other table td {
+  vertical-align: top;
+  padding: 0;
+}
+
+.ap-identification-back .ap-content .ap-content-details .ap-other .ap-details {
+  text-align: center;
+}
+
+.ap-identification-back .ap-content .ap-content-details .ap-other .ap-details small {
+  font-family: "ArialRegular";
+  font-size: 8px;
+}
+
+.ap-identification-back .ap-content .ap-content-details .ap-other .ap-details p {
+  font-family: "ArialBold";
+  margin: 0px;
+  font-size: 13px;
+  font-weight: bold;
+  letter-spacing: -1px;
+}
+
+.ap-identification-back .ap-content .ap-content-approvals {
+  margin-top: 5px;
+}
+
+.ap-identification-back .ap-content .ap-content-approvals .ap-emergency-details {
+  text-align: center;
+}
+
+.ap-identification-back .ap-content .ap-content-approvals .ap-emergency-details .ap-label {
+  font-family: "ArialRegular";
+  font-size: 8px;
+}
+
+.ap-identification-back .ap-content .ap-content-approvals .ap-emergency-details .ap-name {
+  font-family: "ArialBold";
+  margin-top: 0px;
+  margin-bottom: 0px;
+  font-size: 13px;
+  font-weight: bold;
+  letter-spacing: -1px;
+}
+
+.ap-identification-back .ap-content .ap-content-approvals .ap-approval-with-signature {
+  margin-top: 5px;
+  text-align: center;
+}
+
+.ap-identification-back .ap-content .ap-content-approvals .ap-approval-with-signature img {
+  width: 90px;
+  height: 30px;
+}
+
+.ap-identification-back .ap-content .ap-content-approvals .ap-approval-with-signature p {
+  font-family: "ArialBold";
+  margin-bottom: 0%;
+  margin-top: -5px;
+  font-size: 13px;
+  font-weight: bold;
+  line-height: 0;
+}
+
+.ap-identification-back .ap-content .ap-content-approvals .ap-approval-with-signature small {
+  font-family: "ArialRegular";
+  font-size: 8px;
+  font-weight: bold;
+}
+
+.ap-identification-back .ap-content .ap-content-approvals .ap-approval-without-signature {
+  margin-top: 30px;
+  text-align: center;
+}
+
+.ap-identification-back .ap-content .ap-content-approvals .ap-approval-without-signature p {
+  font-family: "ArialBold";
+  margin-bottom: 0%;
+  font-size: 13px;
+  font-weight: bold;
+  line-height: 0;
+  margin-top: 5px;
+}
+
+.ap-identification-back .ap-content .ap-content-approvals .ap-approval-without-signature small {
+  font-family: "ArialRegular";
+  font-size: 8px;
+  font-weight: bold;
+}
+
+.ap-identification-back .ap-content .ap-content-footer {
+  margin-top: 10px;
+  text-align: center;
+}
+
+.ap-identification-back .ap-content .ap-content-footer small {
+  font-family: "ArialBold";
+  font-weight: bold;
+  font-size: 8px;
+}
+
+.ap-identification-back .ap-content .ap-content-footer .ap-details {
+  margin-top: -8px;
+}
+
+.ap-identification-back .ap-content .ap-content-footer .ap-details small {
+  font-size: 8px;
+}
+
+.ap-identification-back .ap-content .ap-content-footer .ap-details-first {
+  margin-top: -4px;
+}
+
+.ap-identification-back .ap-content .ap-content-footer .ap-details-last {
+  font-family: "ArialItalic";
+  margin-top: -4px;
+  font-style: italic;
+}
+

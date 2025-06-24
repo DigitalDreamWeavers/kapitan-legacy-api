@@ -1,0 +1,32 @@
+// Header
+.ap-reports-header{
+    width: 60%;
+    margin: 0 auto;
+}
+
+.ap-reports-header td{
+    vertical-align: middle;
+}
+
+.ap-reports-header-table-text{
+    text-align: center;
+}
+
+
+// Text modifiers
+.ap-text-header{
+    color: color(primary);
+    font-size: 24px;
+    line-height: 16px;
+}
+
+.ap-reports-title{
+    font-size: 18px;
+    line-height: 14px;
+    font-weight: 800;
+}
+
+.ap-reports-meta{
+    font-size: 12px;
+    line-height: 10px;
+}
